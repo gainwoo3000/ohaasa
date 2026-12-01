@@ -1,101 +1,101 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "rankings": [
     {
-      "sign": "양자리",
+      "sign": "전갈자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "카르보나라",
-      "description": "성공을 끌어당길 수 있을 때, 긍정적인 마음가짐을 가지고 이 기회를 놓치지 마세요."
-    },
-    {
-      "sign": "전갈자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "금색",
-      "description": "기쁜 만남이 있을 것 같아요♥ 사람들이 많이 모이는 곳에 가보는 건 어떨까요?"
+      "luckyItem": "액세서리",
+      "description": "특기를 살려 큰 활약을 펼치면 좋은 결과를 얻을 수도 있다. 겸손한 태도가 행운의 열쇠다."
     },
     {
       "sign": "물고기자리",
-      "rank": 3,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "덴푸라 우동",
-      "description": "가족과 함께하는 시간을 소중히 여기고 싶은 날, 대화를 늘리면 좋습니다."
-    },
-    {
-      "sign": "사자자리",
-      "rank": 4,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "생춘권",
-      "description": "주변의 평가가 급상승! 자신이 잘하는 것을 어필해서"
-    },
-    {
-      "sign": "쌍둥이자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "텀블러",
-      "description": "일이 뜻대로 풀릴 거야. 리더십을 발휘해 보자."
-    },
-    {
-      "sign": "사수자리",
-      "rank": 6,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "회색",
-      "description": "기대 이상의 성과를 얻었어요♪ 빠른 판단이 행운의 열쇠"
-    },
-    {
-      "sign": "염소자리",
-      "rank": 7,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
       "luckyItem": "갈색",
-      "description": "레벨업의 기회가 찾아왔다. 사고방식의 전환에 행운이 따른다"
+      "description": "일이 순조롭게 진행될 것 같다. 적극적인 행동에 행운이 따른다."
+    },
+    {
+      "sign": "염소자리",
+      "rank": 3,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "초무침",
+      "description": "좋은 성과를 낼 수 있을 것 같은 예감. 집중력을 발휘하면 GOOD"
+    },
+    {
+      "sign": "양자리",
+      "rank": 4,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "목욕 소금",
+      "description": "새로운 일을 시작할 기회, 용기를 내어 한 걸음 내딛어 보자"
+    },
+    {
+      "sign": "사자자리",
+      "rank": 5,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "클램 차우더",
+      "description": "유익한 조언을 얻어보세요. 윗사람과 시간을 보내는 것도 좋을 것 같아요."
+    },
+    {
+      "sign": "쌍둥이자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "보라색",
+      "description": "즐거운 시간을 보낼 수 있는 날, 주변 사람들과 수다를 떨기 딱 좋아요◎"
     },
     {
       "sign": "게자리",
-      "rank": 8,
+      "rank": 7,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "엽서",
-      "description": "멋진 사람에게서 많은 것을 배울 수 있어. 좋은 점은 적극적으로 흡수하자."
+      "luckyItem": "티슈",
+      "description": "경솔한 언행을 조심해야 할 때는 누구에게나 정중하게 대하려고 노력한다"
     },
     {
       "sign": "황소자리",
-      "rank": 9,
+      "rank": 8,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "노란색",
-      "description": "만족스러운 결과를 얻을 수 있을지도 모른다. 계획적인 행동이 GOOD"
+      "luckyItem": "매운 면",
+      "description": "눈에 띄게 될 것 같으니, 협동심을 중요하게 여기도록 하자"
     },
     {
       "sign": "처녀자리",
-      "rank": 10,
+      "rank": 9,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "화분",
-      "description": "망설임이 생기고 우유부단해지면, 가까운 사람에게 조언을 구해 보자"
+      "luckyItem": "분홍색",
+      "description": "환경 변화에 다소 당황해 하는 듯하지만, 크게 걱정하지 않아도 괜찮습니다."
     },
     {
       "sign": "천칭자리",
-      "rank": 11,
+      "rank": 10,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "스마트워치",
-      "description": "게으름을 피우다 보니 운이 떨어진다… 일을 미루는 것은 금물"
+      "luckyItem": "자전거",
+      "description": "앞으로의 방향에 대해 고민하게 될지도 모르겠네요… 가족과 차분히 상의해 보고"
     },
     {
       "sign": "물병자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "청어",
+      "description": "불만을 느껴 짜증이 나더라도 남을 험담하는 것은 금물입니다"
+    },
+    {
+      "sign": "사수자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "파란색",
-      "description": "주변 사람들의 반감을 살 수도 있으니, 이기적인 태도에 주의하고 상대방의 입장에서 생각해 봐."
+      "luckyItem": "소 힘줄 조림",
+      "description": "부주의한 실수에 주의해야 해요. 약속을 잊어버릴 수도 있으니 평소보다 더 신중하게 행동하세요."
     }
   ]
 }
