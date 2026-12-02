@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "rankings": [
     {
-      "sign": "전갈자리",
+      "sign": "물고기자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "액세서리",
-      "description": "특기를 살려 큰 활약을 펼치면 좋은 결과를 얻을 수도 있다. 겸손한 태도가 행운의 열쇠다."
-    },
-    {
-      "sign": "물고기자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "갈색",
-      "description": "일이 순조롭게 진행될 것 같다. 적극적인 행동에 행운이 따른다."
-    },
-    {
-      "sign": "염소자리",
-      "rank": 3,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "초무침",
-      "description": "좋은 성과를 낼 수 있을 것 같은 예감. 집중력을 발휘하면 GOOD"
-    },
-    {
-      "sign": "양자리",
-      "rank": 4,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "목욕 소금",
-      "description": "새로운 일을 시작할 기회, 용기를 내어 한 걸음 내딛어 보자"
+      "luckyItem": "스테이크",
+      "description": "멋진 만남을 기대해 봐요♥ 친구의 소개를 통해 행운이 찾아올 거예요. 초대받으면 적극적으로 참여하세요."
     },
     {
       "sign": "사자자리",
-      "rank": 5,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "클램 차우더",
-      "description": "유익한 조언을 얻어보세요. 윗사람과 시간을 보내는 것도 좋을 것 같아요."
-    },
-    {
-      "sign": "쌍둥이자리",
-      "rank": 6,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "보라색",
-      "description": "즐거운 시간을 보낼 수 있는 날, 주변 사람들과 수다를 떨기 딱 좋아요◎"
+      "luckyItem": "편지지",
+      "description": "재능을 마음껏 발휘하며 대활약♪ 적극적인 자세가 행운의 열쇠"
     },
     {
       "sign": "게자리",
-      "rank": 7,
+      "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "티슈",
-      "description": "경솔한 언행을 조심해야 할 때는 누구에게나 정중하게 대하려고 노력한다"
+      "luckyItem": "유채꽃",
+      "description": "도전 정신이 왕성해질 것 같다. 목표 의식을 확실히 갖는 것이 좋다."
     },
     {
-      "sign": "황소자리",
-      "rank": 8,
+      "sign": "전갈자리",
+      "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "매운 면",
-      "description": "눈에 띄게 될 것 같으니, 협동심을 중요하게 여기도록 하자"
+      "luckyItem": "계산기",
+      "description": "유익한 정보를 얻자! 행운의 주인공은 옛 친구"
     },
     {
-      "sign": "처녀자리",
-      "rank": 9,
+      "sign": "염소자리",
+      "rank": 5,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "분홍색",
-      "description": "환경 변화에 다소 당황해 하는 듯하지만, 크게 걱정하지 않아도 괜찮습니다."
-    },
-    {
-      "sign": "천칭자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "자전거",
-      "description": "앞으로의 방향에 대해 고민하게 될지도 모르겠네요… 가족과 차분히 상의해 보고"
-    },
-    {
-      "sign": "물병자리",
-      "rank": 11,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "청어",
-      "description": "불만을 느껴 짜증이 나더라도 남을 험담하는 것은 금물입니다"
+      "luckyItem": "무",
+      "description": "일이 순조롭게 진행될 거야. 리더 역할을 맡아보는 건 어때?"
     },
     {
       "sign": "사수자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "분홍색",
+      "description": "약간의 아이디어만으로도 절약할 수 있어요. 점심을 도시락으로 챙기면 GOOD"
+    },
+    {
+      "sign": "양자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "갈색",
+      "description": "당신의 마음이 전해질 때, 이메일로 소통하는 것을 추천합니다"
+    },
+    {
+      "sign": "쌍둥이자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "파인애플",
+      "description": "쇼핑을 즐길 수 있는 날, 점원과 대화를 나눠보는 것도 좋을 것 같아요"
+    },
+    {
+      "sign": "물병자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "숄더백",
+      "description": "비밀이 들통날 것 같아… 성의를 다하는 행동이 중요해"
+    },
+    {
+      "sign": "황소자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "회색",
+      "description": "질투심 때문에 마음이 답답해져요. 다른 사람과 자신을 비교하는 건 그만두세요."
+    },
+    {
+      "sign": "천칭자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "사진 액자",
+      "description": "생각대로 되지 않아 실망스럽다면, 주변 사람들에게 도움을 청해 보자"
+    },
+    {
+      "sign": "처녀자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "소 힘줄 조림",
-      "description": "부주의한 실수에 주의해야 해요. 약속을 잊어버릴 수도 있으니 평소보다 더 신중하게 행동하세요."
+      "luckyItem": "크림색",
+      "description": "예기치 못한 일이 생길 것 같은 예감이 드네요. 오늘은 조심스럽게 지내고, 물건을 잃어버리지 않도록 주의하세요."
     }
   ]
 }
