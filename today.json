@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "rankings": [
     {
-      "sign": "물고기자리",
+      "sign": "사수자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "분홍색",
-      "description": "일이 좋은 방향으로 흘러가는 날, 주변의 기대에 부응할 수 있을지도 모릅니다. 적극적인 자세가 행운의 열쇠입니다."
-    },
-    {
-      "sign": "염소자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "훠궈",
-      "description": "재능을 발휘할 기회, 자신이 잘하는 것을 어필해 보자"
+      "luckyItem": "잡지",
+      "description": "멋진 만남이 있을 것 같아♥ 초대받으면 꼭 참여해 줘. 속마음을 털어놓는 대화에 행운이 따를 거야"
     },
     {
       "sign": "사자자리",
-      "rank": 3,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "바인더",
-      "description": "새로운 세상이 펼쳐질 것 같은 예감. 활동 범위를 넓히면 GOOD"
+      "luckyItem": "황토색",
+      "description": "소원이 이루어질 때 주변 사람들에게 알리면 ◎"
     },
     {
       "sign": "양자리",
-      "rank": 4,
+      "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "커피잔",
-      "description": "유익한 정보를 얻었어요♪ 친구들에게도 알려줘야지"
+      "luckyItem": "돼지고기",
+      "description": "일이 뜻대로 풀리려면, 계획적인 행동이 행운의 열쇠입니다"
     },
     {
       "sign": "천칭자리",
-      "rank": 5,
+      "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "갈비살",
-      "description": "친구들과의 유대감이 더 깊어질 거야. 마음을 말로 전해 줘."
+      "luckyItem": "DVD",
+      "description": "머리가 더 빨라질 것 같아. 일을 단숨에 끝내 줘."
     },
     {
       "sign": "쌍둥이자리",
+      "rank": 5,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "불고기",
+      "description": "활기차게 보낼 수 있는 날, 긍정적인 태도가 GOOD"
+    },
+    {
+      "sign": "물고기자리",
       "rank": 6,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "노란색",
-      "description": "연애 운이 상승해 두근두근♥ 좋아하는 사람과 관계가 진전될지도 몰라요"
+      "luckyItem": "크림색",
+      "description": "재물운이 좋아서 기분이 최고! 오늘은 충동구매를 해도 괜찮아요"
     },
     {
-      "sign": "전갈자리",
+      "sign": "염소자리",
       "rank": 7,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "두부",
-      "description": "큰 전환점이 찾아올 때, 긍정적인 사고방식에 행운이 따른다"
-    },
-    {
-      "sign": "게자리",
-      "rank": 8,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "화장품 파우치",
-      "description": "평온한 하루가 될 것 같네요. 가족과 여유롭게 시간을 보내는 게 딱이에요."
-    },
-    {
-      "sign": "처녀자리",
-      "rank": 9,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "파란색",
-      "description": "지출이 늘어나서 지갑 사정이 빠듯해졌으니, 큰 지출은 자제해 줘"
-    },
-    {
-      "sign": "황소자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "당면 샐러드",
-      "description": "생각대로 되지 않아 짜증이 나고, 무심한 태도에 주의해야 한다"
+      "luckyItem": "덤벨",
+      "description": "성장을 위한 팁을 얻어보세요. 새로운 일에 도전해 보는 것도 좋을 것 같아요."
     },
     {
       "sign": "물병자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "시금치",
+      "description": "일정 관리를 소홀히 하지 말고, 약속을 잊지 않았는지 확인해 보세요"
+    },
+    {
+      "sign": "전갈자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "카메라",
+      "description": "사랑에 방해가 생겨 속이 답답하다… 감정에 휩쓸리지 말고 대화를 나눠 보자"
+    },
+    {
+      "sign": "게자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "금색",
+      "description": "대인 관계에서 문제가 발생했다. 모두와 잘 어울리는 것을 중요하게 생각해야 한다."
+    },
+    {
+      "sign": "처녀자리",
       "rank": 11,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "초록색",
-      "description": "이것저것 너무 많이 생각하다 보니 좀 지친 것 같아. 긴장을 풀고 편안하게 쉬자."
+      "luckyItem": "우표",
+      "description": "주변에서 지적을 받아 실망했다. 조언은 겸허히 받아들여야 한다."
     },
     {
-      "sign": "사수자리",
+      "sign": "황소자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "손수건",
-      "description": "대인관계에 문제가 생길 수 있으니, 오늘은 말과 행동에 각별히 주의하고 가급적 혼자 지내도록 해"
+      "luckyItem": "브로콜리",
+      "description": "누군가 발목을 잡을지도 모릅니다. 혼자서 해결하려고 애쓰지 말고, 믿을 수 있는 동료에게 도움을 청하세요."
     }
   ]
 }
