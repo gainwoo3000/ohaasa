@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rankings": [
     {
-      "sign": "쌍둥이자리",
+      "sign": "물고기자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "탄두리 치킨",
-      "description": "기대 이상의 성과를 얻었다! 직감을 믿고 행동해 보자. 과감한 행동에는 행운이 따른다."
+      "luckyItem": "팔찌",
+      "description": "행운이 가득한 하루가 되길♪ 활기차게 보내고, 긍정적인 마음가짐을 소중히 여기세요"
     },
     {
-      "sign": "양자리",
+      "sign": "쌍둥이자리",
       "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "문고판",
-      "description": "새로운 사랑이 싹틀 것 같아요♥ 가까운 사람과 인연이 생길지도 몰라요"
+      "luckyItem": "마늘 요리",
+      "description": "모두의 평가가 급상승… 신속하고 정확한 행동을 유의하며"
     },
     {
-      "sign": "사자자리",
+      "sign": "양자리",
       "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "가라아게",
-      "description": "쇼핑 운이 좋은 날♪ 처음 가보는 가게에 한번 가보는 건 어떨까요?"
+      "luckyItem": "그린 카레",
+      "description": "가치관을 바꾸게 하는 사건이…! 미지의 분야에 도전해 보자"
     },
     {
-      "sign": "처녀자리",
+      "sign": "사자자리",
       "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "만화",
-      "description": "모두가 나를 의지하게 될지도 몰라요. 무리하지 않는 선에서 도와주세요."
-    },
-    {
-      "sign": "사수자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "산나물",
-      "description": "고민이 말끔히 해결된다. 가족에게 조언을 구하면 좋다."
-    },
-    {
-      "sign": "염소자리",
-      "rank": 6,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "보라색",
-      "description": "로맨틱한 분위기에 두근두근, 좋아하는 사람 곁에 있자"
-    },
-    {
-      "sign": "게자리",
-      "rank": 7,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "포스터",
-      "description": "즐거운 시간을 보낼 수 있어. 친구랑 나가면 GOOD"
+      "luckyItem": "찻잔",
+      "description": "새로운 목표를 찾을 수 있을 거야. 주위에 주의를 기울여 보자."
     },
     {
       "sign": "천칭자리",
-      "rank": 8,
+      "rank": 5,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "편지 세트",
-      "description": "소통 능력 향상, 주변 사람들과 적극적으로 교류하기"
+      "luckyItem": "가지",
+      "description": "연애가 진전될 가능성이 있어요♥ 작은 선물을 건네보는 건 어떨까요?"
     },
     {
-      "sign": "물고기자리",
-      "rank": 9,
+      "sign": "사수자리",
+      "rank": 6,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "컴퓨터",
-      "description": "돈을 너무 많이 써버릴 때, 스트레스 해소를 위한 쇼핑은 금물"
-    },
-    {
-      "sign": "황소자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "봉제인형",
-      "description": "일이 바빠져서 허둥지둥… 부주의한 실수 조심해"
+      "luckyItem": "짙은 녹색",
+      "description": "실력을 발휘할 수 있을 것 같은 예감, 주저하지 말고 자신을 어필하세요"
     },
     {
       "sign": "전갈자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "티슈 케이스",
+      "description": "좋은 전환점이 찾아올지도 모릅니다. 무엇이든 적극적으로 임하면 좋습니다."
+    },
+    {
+      "sign": "게자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "연어알",
+      "description": "지금까지의 노력이 결실을 맺는 날, 나를 지지해 준 사람들에게 감사해 줘"
+    },
+    {
+      "sign": "염소자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "향수",
+      "description": "갑작스러운 일정 변경에 허둥지둥… 침착하게 대처하면 괜찮아요"
+    },
+    {
+      "sign": "처녀자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "열쇠고리",
+      "description": "불필요한 지출이 늘어날 때는 쓸데없는 쇼핑을 자제하도록 하세요"
+    },
+    {
+      "sign": "황소자리",
       "rank": 11,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "파란색",
-      "description": "사방팔방에게 잘 보이려는 태도에 주의해야 한다. 의사를 분명히 밝혀야 한다."
+      "luckyItem": "라키오",
+      "description": "예기치 못한 문제가 발생할 수도 있으니, 혼자서 무리하지 말고 주변 사람들에게 의지하세요."
     },
     {
       "sign": "물병자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "방어 샤브샤브",
-      "description": "가혹한 현실에 직면해 실망했지만, 지금은 인내해야 할 때라고 마음의 준비를 하고, 긍정적인 자세로 운세를 반전시키자"
+      "luckyItem": "자전거",
+      "description": "친구들에게 엄격해질 것 같다. 타인에게 너무 많은 것을 바라는 것은 금물이다. 너그러운 마음으로 지켜봐 주자."
     }
   ]
 }
