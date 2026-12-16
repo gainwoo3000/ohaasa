@@ -2,100 +2,100 @@
   "date": "2026-12-16",
   "rankings": [
     {
-      "sign": "양자리",
+      "sign": "물병자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "안미츠",
-      "description": "재물운이 좋아서 행복해요! 좋은 물건을 살 수 있을지도 몰라요. 활동 범위를 넓히면 GOOD"
-    },
-    {
-      "sign": "물병자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "열쇠고리",
-      "description": "유익한 정보를 얻을 수 있는 날, 행운의 주인공은 가족"
-    },
-    {
-      "sign": "사수자리",
-      "rank": 3,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "팥색",
-      "description": "일이 뜻대로 풀릴 거예요. 적극적인 태도가 행운의 열쇠입니다."
-    },
-    {
-      "sign": "사자자리",
-      "rank": 4,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "덤벨",
-      "description": "실력을 발휘할 수 있을 때♪ 마음껏 어필해도 괜찮아요"
-    },
-    {
-      "sign": "천칭자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "오징어 링",
-      "description": "의외의 사람에게서 구애가!? 천천히 생각해 본 뒤 답장할게요"
+      "luckyItem": "배낭",
+      "description": "알찬 하루를 보낼 수 있을 거야♪ 취미에 푹 빠져보는 것도 좋을 것 같아. 나만의 시간을 마음껏 즐겨봐"
     },
     {
       "sign": "쌍둥이자리",
-      "rank": 6,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "주황색",
-      "description": "새로운 세상이 펼쳐질 것 같은 예감, 관심 있는 분야에 도전해 보자"
+      "luckyItem": "크림색",
+      "description": "승부욕을 발휘할 수 있을 때, 직감을 믿으면 GOOD"
     },
     {
-      "sign": "전갈자리",
-      "rank": 7,
+      "sign": "사자자리",
+      "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "향수",
-      "description": "사랑의 기회를 놓치고 후회하지 않도록, 고집을 부리지 말아 줘"
+      "luckyItem": "일본 전통 과자",
+      "description": "일이 뜻대로 풀립니다! 계획적인 행동이 행운의 열쇠입니다"
     },
     {
-      "sign": "황소자리",
-      "rank": 8,
+      "sign": "양자리",
+      "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "자루소바",
-      "description": "분실물에 주의해야 합니다. 귀중품 관리는 철저히 하세요."
-    },
-    {
-      "sign": "물고기자리",
-      "rank": 9,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "크림 고로케",
-      "description": "할 일을 떠맡게 될지도 모른다. 무리라면 거절해도 괜찮다."
-    },
-    {
-      "sign": "염소자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "잡지",
-      "description": "자신의 의견이 받아들여지지 않아 실망스럽다면… 한 걸음 물러서서 다시 생각해 보는 것이 좋습니다◎"
-    },
-    {
-      "sign": "게자리",
-      "rank": 11,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "양상추",
-      "description": "충동구매로 지갑 사정이 빠듯해졌어요. 무분별한 지출은 자제해 주세요."
+      "luckyItem": "감색",
+      "description": "자기 계발에 안성맞춤인 날, 패션에 신경을 써 보세요"
     },
     {
       "sign": "처녀자리",
+      "rank": 5,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "볼펜",
+      "description": "유익한 정보를 얻었다. 전화나 메일로 행운이 찾아온다."
+    },
+    {
+      "sign": "사수자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "보라색",
+      "description": "의욕이 솟아나고 기력을 최대한 발휘하며 집중력을 발휘하면 ◎"
+    },
+    {
+      "sign": "물고기자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "카르파초",
+      "description": "설레는 일이 생겼어요♥ 좋아하는 사람과 대화를 즐기세요"
+    },
+    {
+      "sign": "전갈자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "커피잔",
+      "description": "문제가 발생할 수도 있으니, 오해를 불러일으킬 수 있는 언행에 주의하세요"
+    },
+    {
+      "sign": "천칭자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "마카로니 그라탕",
+      "description": "주변의 평가가 떨어졌다… 정해진 일은 철저히 지키고"
+    },
+    {
+      "sign": "게자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "만년필",
+      "description": "말의 숨은 뜻을 읽어낼 것 같지만, 있는 그대로 받아들여도 괜찮아"
+    },
+    {
+      "sign": "황소자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "황토색",
+      "description": "개인 플레이에 치우치는 건 안 돼. 팀워크를 염두에 두도록 해 봐."
+    },
+    {
+      "sign": "염소자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "하늘색",
-      "description": "대인관계에서 문제가 발생할 수 있으며, 주변으로부터 반감을 살 가능성이 있으니 협조적인 태도를 보이도록 노력하십시오."
+      "luckyItem": "타코야키",
+      "description": "충격적인 일이 일어날지도 모릅니다. 너무 고민하지 말고 마음을 다잡고, 긍정적인 마음을 잃지 마세요."
     }
   ]
 }
