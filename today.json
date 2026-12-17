@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rankings": [
     {
-      "sign": "물병자리",
+      "sign": "사자자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "배낭",
-      "description": "알찬 하루를 보낼 수 있을 거야♪ 취미에 푹 빠져보는 것도 좋을 것 같아. 나만의 시간을 마음껏 즐겨봐"
-    },
-    {
-      "sign": "쌍둥이자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "크림색",
-      "description": "승부욕을 발휘할 수 있을 때, 직감을 믿으면 GOOD"
-    },
-    {
-      "sign": "사자자리",
-      "rank": 3,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "일본 전통 과자",
-      "description": "일이 뜻대로 풀립니다! 계획적인 행동이 행운의 열쇠입니다"
-    },
-    {
-      "sign": "양자리",
-      "rank": 4,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "감색",
-      "description": "자기 계발에 안성맞춤인 날, 패션에 신경을 써 보세요"
-    },
-    {
-      "sign": "처녀자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "볼펜",
-      "description": "유익한 정보를 얻었다. 전화나 메일로 행운이 찾아온다."
+      "luckyItem": "말이 초밥",
+      "description": "연애 운이 좋아서 행복할 거예요♥ 생각한 대로 일이 풀릴지도 몰라요. 즐거운 시간 보내세요."
     },
     {
       "sign": "사수자리",
-      "rank": 6,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "보라색",
-      "description": "의욕이 솟아나고 기력을 최대한 발휘하며 집중력을 발휘하면 ◎"
+      "luckyItem": "게",
+      "description": "모두의 평가가 급상승! 대담한 행동이 행운의 열쇠"
     },
     {
-      "sign": "물고기자리",
-      "rank": 7,
+      "sign": "물병자리",
+      "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "카르파초",
-      "description": "설레는 일이 생겼어요♥ 좋아하는 사람과 대화를 즐기세요"
-    },
-    {
-      "sign": "전갈자리",
-      "rank": 8,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "커피잔",
-      "description": "문제가 발생할 수도 있으니, 오해를 불러일으킬 수 있는 언행에 주의하세요"
+      "luckyItem": "수건",
+      "description": "성공을 끌어당기는 힘이 있다. 긍정적인 사고방식이 좋다."
     },
     {
       "sign": "천칭자리",
-      "rank": 9,
+      "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "마카로니 그라탕",
-      "description": "주변의 평가가 떨어졌다… 정해진 일은 철저히 지키고"
+      "luckyItem": "목캔디",
+      "description": "재능이 꽃피울 것 같은 예감♪ 주저하지 말고 자신을 어필해 보세요"
+    },
+    {
+      "sign": "양자리",
+      "rank": 5,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "오이",
+      "description": "꿈을 향해 한 걸음 나아가기. 구체적인 계획을 세우면 좋습니다."
+    },
+    {
+      "sign": "쌍둥이자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "브로치",
+      "description": "금전운이 조금씩 상승할 때는 오후부터 쇼핑하는 것을 추천합니다"
+    },
+    {
+      "sign": "전갈자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "초록색",
+      "description": "유익한 정보를 얻어보세요. 주변 사람들의 이야기에 귀를 기울여 보세요."
     },
     {
       "sign": "게자리",
-      "rank": 10,
+      "rank": 8,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "만년필",
-      "description": "말의 숨은 뜻을 읽어낼 것 같지만, 있는 그대로 받아들여도 괜찮아"
+      "luckyItem": "보석 상자",
+      "description": "지금까지 참아왔던 것이 터져 나올지도 모른다. 불만이 있어도 일단 마음을 가라앉히도록 하자."
     },
     {
-      "sign": "황소자리",
-      "rank": 11,
+      "sign": "물고기자리",
+      "rank": 9,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "황토색",
-      "description": "개인 플레이에 치우치는 건 안 돼. 팀워크를 염두에 두도록 해 봐."
+      "luckyItem": "흰색",
+      "description": "사람들과 어울리느라 좀 지친 것 같네요… 기분 전환할 시간을 좀 가져보세요"
     },
     {
       "sign": "염소자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "사진 액자",
+      "description": "자기중심적인 태도에 주의하고, 동료와의 협동심을 소중히 여기자"
+    },
+    {
+      "sign": "처녀자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "미트소스 파스타",
+      "description": "주변에 너무 의존하고 있지는 않은가? 자신이 해야 할 일에 정면으로 맞서 보자"
+    },
+    {
+      "sign": "황소자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "타코야키",
-      "description": "충격적인 일이 일어날지도 모릅니다. 너무 고민하지 말고 마음을 다잡고, 긍정적인 마음을 잃지 마세요."
+      "luckyItem": "덴푸라 우동",
+      "description": "지출이 늘어나서 지갑 사정이 빠듯해졌어. 충동구매를 할 것 같아. 정말 필요한 건지 잘 생각해 봐."
     }
   ]
 }
