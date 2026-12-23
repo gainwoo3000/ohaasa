@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "rankings": [
     {
-      "sign": "물고기자리",
+      "sign": "황소자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "매운 요리",
-      "description": "마음에 드는 상대의 마음을 사로잡을 수 있을 것 같아요♥ 대담한 행동이 GOOD! 당신의 마음을 전해 보는 건 어떨까요?"
-    },
-    {
-      "sign": "전갈자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "파란색",
-      "description": "일이 쑥쑥 잘 풀리는 날, 해야 할 일을 한꺼번에 처리해 보세요"
-    },
-    {
-      "sign": "염소자리",
-      "rank": 3,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "램 찹",
-      "description": "새로운 일을 시작할 기회, 계획을 실행에 옮길 때라면 바로 지금!"
-    },
-    {
-      "sign": "처녀자리",
-      "rank": 4,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "수건",
-      "description": "깜짝 수입이 생길지도 몰라♪ 갖고 싶었던 물건을 사자"
-    },
-    {
-      "sign": "양자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "오키나와 요리",
-      "description": "운 좋은 일이 생길지도 몰라요. 인기 명소에 가보세요."
-    },
-    {
-      "sign": "쌍둥이자리",
-      "rank": 6,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "만화",
-      "description": "기쁜 도움을 받을 것 같은 예감. 무엇이든 최선을 다해 임하며"
-    },
-    {
-      "sign": "게자리",
-      "rank": 7,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "산나물",
-      "description": "사교 관계가 넓어질 것 같다. 밝은 미소에 행운이 따른다."
-    },
-    {
-      "sign": "황소자리",
-      "rank": 8,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "가라아게",
-      "description": "연애 운이 다소 주춤한 편… 지금은 현상 유지를 해도 괜찮아요"
-    },
-    {
-      "sign": "물병자리",
-      "rank": 9,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "봉제인형",
-      "description": "대충 처리할 수도 있으니, 소홀함 없이 꼼꼼하게 대응하는 것이 좋습니다."
-    },
-    {
-      "sign": "천칭자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "메밀국수",
-      "description": "너무 열을 올려 헛돌기만 한다. 침착하게 행동하도록 하자."
+      "luckyItem": "문고판",
+      "description": "행운을 불러오는 기회. “이거다!”라고 생각되면 바로 행동으로 옮겨 보세요. 유익한 정보도 얻을 수 있어요."
     },
     {
       "sign": "사수자리",
-      "rank": 11,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "초록색",
-      "description": "쓸데없는 지출이 늘어날 것 같으니, 지갑 끈을 다시 꽉 조여야겠네요."
+      "luckyItem": "회색",
+      "description": "재능이 인정받을지도 몰라. 주변의 관심도 한 몸에 받을 거야."
     },
     {
       "sign": "사자자리",
+      "rank": 3,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "방어",
+      "description": "쇼핑 운이 좋아서 기분이 최고! 세일 정보를 확인해 보세요"
+    },
+    {
+      "sign": "물병자리",
+      "rank": 4,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "보라색",
+      "description": "좋은 조언을 들을 수 있는 날. 친구와 함께 시간을 보내면 ◎"
+    },
+    {
+      "sign": "쌍둥이자리",
+      "rank": 5,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "초록색",
+      "description": "고민이 말끔히 해결된다. 긍정적인 태도가 행운의 열쇠다."
+    },
+    {
+      "sign": "천칭자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "포스터",
+      "description": "드라마틱한 전개가 기대돼요♥ 적극적으로 움직이면 GOOD"
+    },
+    {
+      "sign": "전갈자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "일정 수첩",
+      "description": "라이벌에게 선수를 뺏길지도 모른다. 조급해하지 말고 일단 마음을 가라앉히고"
+    },
+    {
+      "sign": "게자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "빨간색",
+      "description": "이기적인 태도는 금물입니다. 협동심을 중요하게 여기도록 하세요."
+    },
+    {
+      "sign": "물고기자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "생강 돼지고기 구이",
+      "description": "충동구매를 해서 실패할 것 같아. 정말 필요한 것만 골라야지."
+    },
+    {
+      "sign": "염소자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "사츠마아게",
+      "description": "집중력이 떨어질 때는 무리하지 말고 잠시 쉬는 게 좋을지도 모릅니다"
+    },
+    {
+      "sign": "처녀자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "골동품",
+      "description": "억지스러운 방식에 주의해야 해요. 상대방의 입장을 생각해 주세요."
+    },
+    {
+      "sign": "양자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "손수건",
-      "description": "제멋대로인 태도에 주의하고, 감정에 휩쓸리는 것은 금물이다. 자신을 되돌아볼 시간을 갖자."
+      "luckyItem": "갈색",
+      "description": "혼자서 무턱대고 달려가서 후회했다. 문제를 일으키지 않도록 신중한 행동을 하도록 노력하겠다."
     }
   ]
 }
