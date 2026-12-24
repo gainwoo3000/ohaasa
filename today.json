@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "rankings": [
     {
-      "sign": "황소자리",
+      "sign": "사수자리",
       "rank": 1,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "문고판",
-      "description": "행운을 불러오는 기회. “이거다!”라고 생각되면 바로 행동으로 옮겨 보세요. 유익한 정보도 얻을 수 있어요."
-    },
-    {
-      "sign": "사수자리",
-      "rank": 2,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "회색",
-      "description": "재능이 인정받을지도 몰라. 주변의 관심도 한 몸에 받을 거야."
+      "luckyItem": "열쇠고리",
+      "description": "인맥을 넓힐 기회. 멋진 만남이 있을 것 같아. 초대받으면 꼭 참여해 봐."
     },
     {
       "sign": "사자자리",
-      "rank": 3,
+      "rank": 2,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "방어",
-      "description": "쇼핑 운이 좋아서 기분이 최고! 세일 정보를 확인해 보세요"
+      "luckyItem": "향토 요리",
+      "description": "연애 운이 상승해 최상의 컨디션♥ 고백할 거라면 오늘!"
     },
     {
       "sign": "물병자리",
-      "rank": 4,
+      "rank": 3,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "보라색",
-      "description": "좋은 조언을 들을 수 있는 날. 친구와 함께 시간을 보내면 ◎"
-    },
-    {
-      "sign": "쌍둥이자리",
-      "rank": 5,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "초록색",
-      "description": "고민이 말끔히 해결된다. 긍정적인 태도가 행운의 열쇠다."
+      "luckyItem": "카레 우동",
+      "description": "좋은 아이디어가 떠오를 것 같은 예감. 바로 실행에 옮기면 GOOD"
     },
     {
       "sign": "천칭자리",
-      "rank": 6,
+      "rank": 4,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "포스터",
-      "description": "드라마틱한 전개가 기대돼요♥ 적극적으로 움직이면 GOOD"
+      "luckyItem": "주황색",
+      "description": "유용한 정보를 얻어보세요. 동료들의 이야기에 귀를 기울여 보세요."
     },
     {
-      "sign": "전갈자리",
-      "rank": 7,
+      "sign": "황소자리",
+      "rank": 5,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "일정 수첩",
-      "description": "라이벌에게 선수를 뺏길지도 모른다. 조급해하지 말고 일단 마음을 가라앉히고"
-    },
-    {
-      "sign": "게자리",
-      "rank": 8,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "빨간색",
-      "description": "이기적인 태도는 금물입니다. 협동심을 중요하게 여기도록 하세요."
-    },
-    {
-      "sign": "물고기자리",
-      "rank": 9,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "생강 돼지고기 구이",
-      "description": "충동구매를 해서 실패할 것 같아. 정말 필요한 것만 골라야지."
-    },
-    {
-      "sign": "염소자리",
-      "rank": 10,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "사츠마아게",
-      "description": "집중력이 떨어질 때는 무리하지 말고 잠시 쉬는 게 좋을지도 모릅니다"
-    },
-    {
-      "sign": "처녀자리",
-      "rank": 11,
-      "period": "",
-      "luckyColor": "-",
-      "luckyItem": "골동품",
-      "description": "억지스러운 방식에 주의해야 해요. 상대방의 입장을 생각해 주세요."
+      "luckyItem": "딤섬",
+      "description": "지금까지의 노력이 결실을 맺을 거야. 긍정적인 태도에는 행운이 따른다."
     },
     {
       "sign": "양자리",
+      "rank": 6,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "필통",
+      "description": "모두에게 인기 있는 사람이 될지도 몰라♪ 사교성을 발휘하면 ◎"
+    },
+    {
+      "sign": "쌍둥이자리",
+      "rank": 7,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "딸기",
+      "description": "당신만의 매력이 빛나는 날, 긴장을 풀고 편안한 마음으로 지내보자"
+    },
+    {
+      "sign": "처녀자리",
+      "rank": 8,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "덤벨",
+      "description": "일이 순조롭게 진행될 때는 계획적으로 움직이는 것이 좋을지도 모른다"
+    },
+    {
+      "sign": "전갈자리",
+      "rank": 9,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "잡지",
+      "description": "바쁜 하루가 될 것 같네요. 기운을 내서 잘 헤쳐 나가야겠어요."
+    },
+    {
+      "sign": "게자리",
+      "rank": 10,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "전동 칫솔",
+      "description": "혼자서 해결할 수 없는 문제가 생겼다면 친구에게 상담해 봐"
+    },
+    {
+      "sign": "물고기자리",
+      "rank": 11,
+      "period": "",
+      "luckyColor": "-",
+      "luckyItem": "지갑",
+      "description": "욕심을 부리면 운이 떨어진다. 상대방에게 너무 많은 것을 바라지 말자."
+    },
+    {
+      "sign": "염소자리",
       "rank": 12,
       "period": "",
       "luckyColor": "-",
-      "luckyItem": "갈색",
-      "description": "혼자서 무턱대고 달려가서 후회했다. 문제를 일으키지 않도록 신중한 행동을 하도록 노력하겠다."
+      "luckyItem": "찌개",
+      "description": "문제에 휘말릴 수도 있으니, 당황해서 행동하는 것은 금물입니다. 침착하게 대처하면 괜찮습니다."
     }
   ]
 }
