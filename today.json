@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "rankings": [
     {
       "sign": "황소자리",
@@ -23,7 +23,7 @@
       "period": "",
       "luckyColor": "-",
       "luckyItem": "찻잔",
-      "description": "알뜰하게 쇼핑할 수 있을지도 몰라요. 세일 정보를 확인해 보세요."
+      "description": "알뜰하게 쇼핑할 기회가 있을지도 몰라요. 할인 행사를 확인해 보세요."
     },
     {
       "sign": "물병자리",
@@ -47,7 +47,7 @@
       "period": "",
       "luckyColor": "-",
       "luckyItem": "은색",
-      "description": "영감이 솟아날 때, 어떤 일에도 적극적으로 임하고"
+      "description": "영감이 솟아날 때, 어떤 일에도 적극적으로 임하며"
     },
     {
       "sign": "전갈자리",
@@ -71,7 +71,7 @@
       "period": "",
       "luckyColor": "-",
       "luckyItem": "캡슐 장난감",
-      "description": "혼자서 헛돌 것 같아. 성급한 판단을 하지 않도록 조심해."
+      "description": "혼자서 헛돌게 될 것 같아. 성급한 판단을 하지 않도록 조심해."
     },
     {
       "sign": "염소자리",
